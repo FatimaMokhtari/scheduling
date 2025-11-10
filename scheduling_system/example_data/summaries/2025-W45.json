@@ -1,0 +1,76 @@
+{
+  "summary_id": "SUM_2025-W45",
+  "week_id": "2025-W45",
+  "generation_date": "2025-11-10T21:11:05.041578",
+  "course_hours_summary": {
+    "ORG_CHEM_THEORY": {
+      "course_name": "Organic Chemistry - Theory",
+      "hours_scheduled_this_week": 30.0,
+      "hours_completed_before": 0,
+      "hours_completed_after": 30.0,
+      "hours_remaining_after": 90.0,
+      "completion_percentage": 25.0
+    },
+    "INORG_CHEM_THEORY": {
+      "course_name": "Inorganic Chemistry - Theory",
+      "hours_scheduled_this_week": 6.0,
+      "hours_completed_before": 0,
+      "hours_completed_after": 6.0,
+      "hours_remaining_after": 94.0,
+      "completion_percentage": 6.0
+    },
+    "PHYS_CHEM_THEORY": {
+      "course_name": "Physical Chemistry - Theory",
+      "hours_scheduled_this_week": 4.0,
+      "hours_completed_before": 0,
+      "hours_completed_after": 4.0,
+      "hours_remaining_after": 106.0,
+      "completion_percentage": 3.6363636363636362
+    }
+  },
+  "teacher_hours_summary": {
+    "T001": {
+      "teacher_name": "Dr. Sarah Johnson",
+      "hours_scheduled_this_week": 30.0,
+      "ytd_hours_before": 0,
+      "ytd_hours_after": 30.0,
+      "remaining_hours": 690.0,
+      "contract_progress": 4.166666666666666
+    },
+    "T002": {
+      "teacher_name": "Prof. Michael Chen",
+      "hours_scheduled_this_week": 6.0,
+      "ytd_hours_before": 0,
+      "ytd_hours_after": 6.0,
+      "remaining_hours": 674.0,
+      "contract_progress": 0.8823529411764706
+    },
+    "T003": {
+      "teacher_name": "Dr. Emily Rodriguez",
+      "hours_scheduled_this_week": 4.0,
+      "ytd_hours_before": 0,
+      "ytd_hours_after": 4.0,
+      "remaining_hours": 696.0,
+      "contract_progress": 0.5714285714285714
+    }
+  },
+  "overall_statistics": {
+    "total_classes_scheduled": 20,
+    "total_hours_scheduled": 40.0,
+    "courses_with_classes": 3,
+    "teachers_assigned": 3,
+    "average_hours_per_teacher": 13.333333333333334
+  },
+  "warnings": [
+    "Could only schedule 30.0h for Organic Chemistry - Theory, short by 90.0h",
+    "Could only schedule 0.0h for Organic Chemistry - Laboratory, short by 80.0h",
+    "Could only schedule 6.0h for Inorganic Chemistry - Theory, short by 94.0h",
+    "Could only schedule 0.0h for Inorganic Chemistry - Laboratory, short by 70.0h",
+    "Could only schedule 4.0h for Physical Chemistry - Theory, short by 106.0h",
+    "Could only schedule 0.0h for Physical Chemistry - Laboratory, short by 75.0h",
+    "Could only schedule 0.0h for Analytical Chemistry - Theory, short by 90.0h",
+    "Could only schedule 0.0h for Analytical Chemistry - Laboratory, short by 60.0h",
+    "Could only schedule 0.0h for General Chemistry, short by 95.0h"
+  ],
+  "conflicts": []
+}

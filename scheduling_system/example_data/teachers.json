@@ -1,0 +1,236 @@
+{
+  "T001": {
+    "teacher_id": "T001",
+    "name": "Dr. Sarah Johnson",
+    "specialization": "Organic Chemistry",
+    "qualified_courses": [
+      "ORG_CHEM_THEORY",
+      "ORG_CHEM_LAB",
+      "GENERAL_CHEM"
+    ],
+    "annual_contract": {
+      "total_hours_per_year": 720,
+      "hours_completed_ytd": 0,
+      "monthly_hour_targets": {
+        "2025-09": 60,
+        "2025-10": 65,
+        "2025-11": 60,
+        "2025-12": 50,
+        "2026-01": 55,
+        "2026-02": 60,
+        "2026-03": 65,
+        "2026-04": 60,
+        "2026-05": 65,
+        "2026-06": 60
+      },
+      "allowed_holiday_days_per_year": 20,
+      "taken_holidays": []
+    },
+    "availability": {
+      "Monday": [
+        "08:00-10:00",
+        "10:00-12:00",
+        "14:00-16:00"
+      ],
+      "Tuesday": [
+        "08:00-10:00",
+        "10:00-12:00",
+        "14:00-16:00",
+        "16:00-18:00"
+      ],
+      "Wednesday": [
+        "08:00-10:00",
+        "14:00-16:00",
+        "16:00-18:00"
+      ],
+      "Thursday": [
+        "08:00-10:00",
+        "10:00-12:00",
+        "14:00-16:00"
+      ],
+      "Friday": [
+        "08:00-10:00",
+        "10:00-12:00"
+      ]
+    },
+    "status": "active",
+    "date_added": "2025-11-10",
+    "date_removed": null
+  },
+  "T002": {
+    "teacher_id": "T002",
+    "name": "Prof. Michael Chen",
+    "specialization": "Inorganic Chemistry",
+    "qualified_courses": [
+      "INORG_CHEM_THEORY",
+      "INORG_CHEM_LAB",
+      "GENERAL_CHEM"
+    ],
+    "annual_contract": {
+      "total_hours_per_year": 680,
+      "hours_completed_ytd": 0,
+      "monthly_hour_targets": {
+        "2025-09": 55,
+        "2025-10": 60,
+        "2025-11": 58,
+        "2025-12": 48,
+        "2026-01": 52,
+        "2026-02": 58,
+        "2026-03": 62,
+        "2026-04": 58,
+        "2026-05": 62,
+        "2026-06": 57
+      },
+      "allowed_holiday_days_per_year": 20,
+      "taken_holidays": []
+    },
+    "availability": {
+      "Monday": [
+        "08:00-10:00",
+        "10:00-12:00"
+      ],
+      "Tuesday": [
+        "08:00-10:00",
+        "10:00-12:00",
+        "14:00-16:00"
+      ],
+      "Wednesday": [
+        "08:00-10:00",
+        "10:00-12:00",
+        "14:00-16:00",
+        "16:00-18:00"
+      ],
+      "Thursday": [
+        "08:00-10:00",
+        "10:00-12:00",
+        "14:00-16:00",
+        "16:00-18:00"
+      ],
+      "Friday": [
+        "08:00-10:00",
+        "10:00-12:00",
+        "14:00-16:00"
+      ]
+    },
+    "status": "active",
+    "date_added": "2025-11-10",
+    "date_removed": null
+  },
+  "T003": {
+    "teacher_id": "T003",
+    "name": "Dr. Emily Rodriguez",
+    "specialization": "Physical Chemistry",
+    "qualified_courses": [
+      "PHYS_CHEM_THEORY",
+      "PHYS_CHEM_LAB",
+      "ANALYTICAL_CHEM"
+    ],
+    "annual_contract": {
+      "total_hours_per_year": 700,
+      "hours_completed_ytd": 0,
+      "monthly_hour_targets": {
+        "2025-09": 58,
+        "2025-10": 62,
+        "2025-11": 60,
+        "2025-12": 50,
+        "2026-01": 54,
+        "2026-02": 60,
+        "2026-03": 64,
+        "2026-04": 60,
+        "2026-05": 64,
+        "2026-06": 58
+      },
+      "allowed_holiday_days_per_year": 20,
+      "taken_holidays": []
+    },
+    "availability": {
+      "Monday": [
+        "10:00-12:00",
+        "14:00-16:00",
+        "16:00-18:00"
+      ],
+      "Tuesday": [
+        "08:00-10:00",
+        "10:00-12:00",
+        "14:00-16:00"
+      ],
+      "Wednesday": [
+        "08:00-10:00",
+        "10:00-12:00"
+      ],
+      "Thursday": [
+        "08:00-10:00",
+        "10:00-12:00",
+        "14:00-16:00",
+        "16:00-18:00"
+      ],
+      "Friday": [
+        "08:00-10:00",
+        "10:00-12:00",
+        "14:00-16:00",
+        "16:00-18:00"
+      ]
+    },
+    "status": "active",
+    "date_added": "2025-11-10",
+    "date_removed": null
+  },
+  "T004": {
+    "teacher_id": "T004",
+    "name": "Dr. James Wilson",
+    "specialization": "Analytical Chemistry",
+    "qualified_courses": [
+      "ANALYTICAL_CHEM",
+      "ANALYTICAL_LAB",
+      "GENERAL_CHEM"
+    ],
+    "annual_contract": {
+      "total_hours_per_year": 660,
+      "hours_completed_ytd": 0,
+      "monthly_hour_targets": {
+        "2025-09": 54,
+        "2025-10": 58,
+        "2025-11": 56,
+        "2025-12": 46,
+        "2026-01": 50,
+        "2026-02": 56,
+        "2026-03": 60,
+        "2026-04": 56,
+        "2026-05": 60,
+        "2026-06": 54
+      },
+      "allowed_holiday_days_per_year": 20,
+      "taken_holidays": []
+    },
+    "availability": {
+      "Monday": [
+        "08:00-10:00",
+        "14:00-16:00",
+        "16:00-18:00"
+      ],
+      "Tuesday": [
+        "08:00-10:00",
+        "10:00-12:00",
+        "14:00-16:00",
+        "16:00-18:00"
+      ],
+      "Wednesday": [
+        "10:00-12:00",
+        "14:00-16:00",
+        "16:00-18:00"
+      ],
+      "Thursday": [
+        "08:00-10:00",
+        "14:00-16:00"
+      ],
+      "Friday": [
+        "08:00-10:00",
+        "10:00-12:00",
+        "14:00-16:00"
+      ]
+    },
+    "status": "active",
+    "date_added": "2025-11-10",
+    "date_removed": null
+  }
+}

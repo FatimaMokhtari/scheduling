@@ -1,0 +1,21 @@
+Schedule ID,Week,Day,Time Slot,Teacher,Course,Course Type,Hours,Status
+SCH_2025-W45_000,2025-W45,Monday,08:00-10:00,Dr. Sarah Johnson,Organic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_001,2025-W45,Monday,10:00-12:00,Dr. Sarah Johnson,Organic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_002,2025-W45,Monday,14:00-16:00,Dr. Sarah Johnson,Organic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_003,2025-W45,Tuesday,08:00-10:00,Dr. Sarah Johnson,Organic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_004,2025-W45,Tuesday,10:00-12:00,Dr. Sarah Johnson,Organic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_005,2025-W45,Tuesday,14:00-16:00,Dr. Sarah Johnson,Organic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_006,2025-W45,Tuesday,16:00-18:00,Dr. Sarah Johnson,Organic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_007,2025-W45,Wednesday,08:00-10:00,Dr. Sarah Johnson,Organic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_008,2025-W45,Wednesday,14:00-16:00,Dr. Sarah Johnson,Organic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_009,2025-W45,Wednesday,16:00-18:00,Dr. Sarah Johnson,Organic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_010,2025-W45,Thursday,08:00-10:00,Dr. Sarah Johnson,Organic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_011,2025-W45,Thursday,10:00-12:00,Dr. Sarah Johnson,Organic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_012,2025-W45,Thursday,14:00-16:00,Dr. Sarah Johnson,Organic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_013,2025-W45,Friday,08:00-10:00,Dr. Sarah Johnson,Organic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_014,2025-W45,Friday,10:00-12:00,Dr. Sarah Johnson,Organic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_015,2025-W45,Wednesday,10:00-12:00,Prof. Michael Chen,Inorganic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_016,2025-W45,Thursday,16:00-18:00,Prof. Michael Chen,Inorganic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_017,2025-W45,Friday,14:00-16:00,Prof. Michael Chen,Inorganic Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_018,2025-W45,Monday,16:00-18:00,Dr. Emily Rodriguez,Physical Chemistry - Theory,theoretical,2.0,scheduled
+SCH_2025-W45_019,2025-W45,Friday,16:00-18:00,Dr. Emily Rodriguez,Physical Chemistry - Theory,theoretical,2.0,scheduled

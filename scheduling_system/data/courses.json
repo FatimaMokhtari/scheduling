@@ -1,0 +1,116 @@
+{
+  "ORG_CHEM_THEORY": {
+    "course_id": "ORG_CHEM_THEORY",
+    "name": "Organic Chemistry - Theory",
+    "type": "theoretical",
+    "total_hours_per_year": 120,
+    "hours_completed_ytd": 30.0,
+    "required_teacher_specializations": [
+      "Organic Chemistry",
+      "General Chemistry"
+    ],
+    "active": true,
+    "weekly_hour_recommendations": 4
+  },
+  "ORG_CHEM_LAB": {
+    "course_id": "ORG_CHEM_LAB",
+    "name": "Organic Chemistry - Laboratory",
+    "type": "practical",
+    "total_hours_per_year": 80,
+    "hours_completed_ytd": 0,
+    "required_teacher_specializations": [
+      "Organic Chemistry"
+    ],
+    "active": true,
+    "weekly_hour_recommendations": 3
+  },
+  "INORG_CHEM_THEORY": {
+    "course_id": "INORG_CHEM_THEORY",
+    "name": "Inorganic Chemistry - Theory",
+    "type": "theoretical",
+    "total_hours_per_year": 100,
+    "hours_completed_ytd": 6.0,
+    "required_teacher_specializations": [
+      "Inorganic Chemistry",
+      "General Chemistry"
+    ],
+    "active": true,
+    "weekly_hour_recommendations": 4
+  },
+  "INORG_CHEM_LAB": {
+    "course_id": "INORG_CHEM_LAB",
+    "name": "Inorganic Chemistry - Laboratory",
+    "type": "practical",
+    "total_hours_per_year": 70,
+    "hours_completed_ytd": 0,
+    "required_teacher_specializations": [
+      "Inorganic Chemistry"
+    ],
+    "active": true,
+    "weekly_hour_recommendations": 2
+  },
+  "PHYS_CHEM_THEORY": {
+    "course_id": "PHYS_CHEM_THEORY",
+    "name": "Physical Chemistry - Theory",
+    "type": "theoretical",
+    "total_hours_per_year": 110,
+    "hours_completed_ytd": 4.0,
+    "required_teacher_specializations": [
+      "Physical Chemistry"
+    ],
+    "active": true,
+    "weekly_hour_recommendations": 4
+  },
+  "PHYS_CHEM_LAB": {
+    "course_id": "PHYS_CHEM_LAB",
+    "name": "Physical Chemistry - Laboratory",
+    "type": "practical",
+    "total_hours_per_year": 75,
+    "hours_completed_ytd": 0,
+    "required_teacher_specializations": [
+      "Physical Chemistry"
+    ],
+    "active": true,
+    "weekly_hour_recommendations": 2
+  },
+  "ANALYTICAL_CHEM": {
+    "course_id": "ANALYTICAL_CHEM",
+    "name": "Analytical Chemistry - Theory",
+    "type": "theoretical",
+    "total_hours_per_year": 90,
+    "hours_completed_ytd": 0,
+    "required_teacher_specializations": [
+      "Analytical Chemistry",
+      "Physical Chemistry"
+    ],
+    "active": true,
+    "weekly_hour_recommendations": 3
+  },
+  "ANALYTICAL_LAB": {
+    "course_id": "ANALYTICAL_LAB",
+    "name": "Analytical Chemistry - Laboratory",
+    "type": "practical",
+    "total_hours_per_year": 60,
+    "hours_completed_ytd": 0,
+    "required_teacher_specializations": [
+      "Analytical Chemistry"
+    ],
+    "active": true,
+    "weekly_hour_recommendations": 2
+  },
+  "GENERAL_CHEM": {
+    "course_id": "GENERAL_CHEM",
+    "name": "General Chemistry",
+    "type": "theoretical",
+    "total_hours_per_year": 95,
+    "hours_completed_ytd": 0,
+    "required_teacher_specializations": [
+      "Organic Chemistry",
+      "Inorganic Chemistry",
+      "General Chemistry",
+      "Analytical Chemistry"
+    ],
+    "active": true,
+    "weekly_hour_recommendations": 3
+  }
+}
